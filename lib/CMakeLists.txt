@@ -1,0 +1,7 @@
+add_subdirectory(Application)
+add_subdirectory(ArgsParser)
+add_subdirectory(CacheService)
+add_subdirectory(HttpClient)
+add_subdirectory(Presenter)
+add_subdirectory(RouteConfig)
+add_subdirectory(RouteManager)

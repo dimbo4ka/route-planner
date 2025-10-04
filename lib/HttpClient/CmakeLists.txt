@@ -1,0 +1,16 @@
+add_library(
+    HttpClient
+    STATIC
+    HttpFetcher.hpp HttpFetcher.cpp
+    CityCodeParser.hpp CityCodeParser.cpp
+    ScheduleFetcher.hpp ScheduleFetcher.cpp
+)
+
+target_include_directories(HttpClient PUBLIC ${PROJECT_SOURCE_DIR})
+target_link_libraries(
+    HttpClient 
+    PUBLIC
+    cpr::cpr 
+    nlohmann_json::nlohmann_json 
+)
+target_link_libraries(HttpClient PRIVATE RouteConfig)
